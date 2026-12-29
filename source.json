@@ -1,0 +1,26 @@
+{
+  "name": "Brazil · Focus annual expectations",
+  "hosts": [
+    "olinda.bcb.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_focus_annual_expectations",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_FOCUS_ANNUAL_EXPECTATIONS.csv",
+          "BR_FOCUS_LATEST_PATH.csv"
+        ],
+        "assets": []
+      },
+      "required": [
+        "BR_FOCUS_ANNUAL_EXPECTATIONS.csv",
+        "BR_FOCUS_LATEST_PATH.csv"
+      ]
+    }
+  ]
+}
